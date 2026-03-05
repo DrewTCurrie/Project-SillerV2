@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.npm/
+.pnpm-store/
+.yarn/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+pnpm-debug.log*
+*.log
+
+# Build and cache artifacts
+dist/
+build/
+out/
+.next/
+.vite/
+.turbo/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Project-specific generated outputs
+VideoPuller/venv/
+VideoPuller/frames_out/
+VideoPuller/videos_out/
+VideoPuller/videos_cache/
+VideoPuller/hub_bootstrap_out/
+VideoPuller/HubDetector.coco/
+runs/
